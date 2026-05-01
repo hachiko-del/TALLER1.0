@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevHub | Implementación de Proyectos</title>
+    <meta name="description" content="Índice de implementación de proyectos web.">
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/logo_upla.png" alt="Logo UPLA">
+            UNIVERSIDAD PERUANA <span>LOS ANDES</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html#portfolio">Mi Perfil</a></li>
+            <li><a href="index.html#git">Git</a></li>
+            <li><a href="index.html#github">GitHub</a></li>
+            <li><a href="proyectos.html" class="active">Proyectos</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section id="proyectos" class="section" style="flex-direction: column; justify-content: flex-start; padding-top: 150px;">
+            <div class="content-wrapper">
+                <h1 class="cyber-text">Mis Proyectos</h1>
+                <p class="subtitle">Desarrollo semanal organizado por unidades académicas.</p>
+
+                <div class="proyectos-grid" style="width: 100%; max-width: 1100px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px;">
+                    <!-- UNIDAD 1 -->
+                    <div class="unidad-container">
+                        <h2 style="color: var(--primary-neon); margin-bottom: 20px; border-left: 4px solid var(--primary-neon); padding-left: 15px;">UNIDAD 1</h2>
+                        <div class="semanas-list" style="display: flex; flex-direction: column; gap: 15px;">
+                            <div class="card week-card bg-maven" style="padding: 20px; transform: none; cursor: default;">
+                                <h3>APACHE MAVEN</h3>
+                                <p>Gestión y construcción de proyectos Java, dependencias y ciclo de vida.</p>
+                               <div class="week-actions">
+                                    <a href="https://canva.link/hgf007asoea3ncs" target="_blank" class="btn-action canva">Canva</a>
+                                    <a href="#" class="btn-action pdf">PDF</a>
+                                </div>
+                            </div>
+                            <div class="card week-card bg-coding" style="padding: 20px; transform: none; cursor: default;">
+                                <h3>PROGRAMACION ORIENTADA A OBJETOS</h3>
+                                <p>Estructura Semántica con HTML5 y Maquetación Inicial.</p>
+                                <div class="week-actions">
+                                    <a href="https://canva.link/hgf007asoea3ncs" target="_blank" class="btn-action canva">Canva</a>
+                                    <a href="#" class="btn-action pdf">PDF</a>
+                                </div>
+                            </div>
+                            <div class="card week-card bg-coding" style="padding: 20px; transform: none; cursor: default;">
+                                <h3>PROGRAMACION ORIENTADA A OBJETOS</h3>
+                                <p>Estilos Avanzados con CSS3, Flexbox y Grid Layout.</p>
+                                <div class="week-actions">
+                                    <a href="https://canva.link/hgf007asoea3ncs" target="_blank" class="btn-action canva">Canva</a>
+                                    <a href="#" class="btn-action pdf">PDF</a>
+                                </div>
+                            </div>
+                            <div class="card week-card bg-coding" style="padding: 20px; transform: none; cursor: default;">
+                                <h3>Semana 4</h3>
+                                <p>Diseño Responsivo y Adaptación a Dispositivos Móviles.</p>
+                                <div class="week-actions">
+                                    <a href="#" class="btn-action pdf">PDF</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- UNIDAD 2 -->
+                    <div class="unidad-container">
+                        <h2 style="color: #a855f7; margin-bottom: 20px; border-left: 4px solid #a855f7; padding-left: 15px;">UNIDAD 2</h2>
+                        <div class="semanas-list" style="display: flex; flex-direction: column; gap: 15px;">
+                            <div class="card week-card bg-coding" style="padding: 20px; transform: none; cursor: default;">
+                                <h3>Semana 5</h3>
+                                <p>Fundamentos de JavaScript: Lógica y Manipulación del DOM.</p>
+                                <div class="week-actions">
+                                    <a href="#" class="btn-action pdf">PDF</a>
+                                </div>
+                            </div>
+                            <div class="card week-card bg-coding" style="padding: 20px; transform: none; cursor: default;">
+                                <h3>Semana 6</h3>
+                                <p>Interactividad Avanzada y Eventos en el Navegador.</p>
+                                <div class="week-actions">
+                                    <a href="#" class="btn-action pdf">PDF</a>
+                                </div>
+                            </div>
+                            <div class="card week-card bg-cloud" style="padding: 20px; transform: none; cursor: default;">
+                                <h3>Semana 7</h3>
+                                <p>Control de Versiones Profesional con Git y Trabajo en GitHub.</p>
+                                <div class="week-actions">
+                                    <a href="#" class="btn-action pdf">PDF</a>
+                                </div>
+                            </div>
+                            <div class="card week-card bg-cloud" style="padding: 20px; transform: none; cursor: default;">
+                                <h3>Semana 8</h3>
+                                <p>Integración Final y Despliegue de Aplicaciones Web.</p>
+                                <div class="week-actions">
+                                    <a href="#" class="btn-action pdf">PDF</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODAL PARA VISUALIZACIÓN DIRECTA -->
+        <div id="url-modal" class="modal-overlay">
+            <div class="modal-content" style="max-width: 90%; height: 85vh; display: flex; flex-direction: column; padding: 20px;">
+                <span class="modal-close">&times;</span>
+                <div class="modal-body" style="flex: 1; margin-top: 20px;">
+                    <iframe id="modal-iframe" src="" frameborder="0" style="width: 100%; height: 100%; border-radius: 10px;"></iframe>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

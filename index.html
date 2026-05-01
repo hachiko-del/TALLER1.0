@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevHub | Git, GitHub & Portfolio</title>
+    <meta name="description" content="Manual interactivo de Git, GitHub y Portfolio de desarrollador web.">
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/logo_upla.png" alt="Logo UPLA">
+            UNIVERSIDAD PERUANA <span>LOS ANDES</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#portfolio" class="active">Mi Perfil</a></li>
+            <li><a href="#git">Git</a></li>
+            <li><a href="#github">GitHub</a></li>
+            <li><a href="proyectos.html">Proyectos</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <!-- SECCIÓN 1: PORTFOLIO -->
+        <section id="portfolio" class="section">
+            <div class="content-wrapper">
+                <h1 class="cyber-text">Mi Perfil</h1>
+
+                <div class="profile-section">
+                    <div class="profile-card">
+                        <div class="avatar">
+                            <div class="avatar-img"></div>
+                        </div>
+                        <h2>CARLOS JAVIER HUAMANI QUIÑONES</h2>
+                        <p>Transformando ideas en experiencias interactivas con código limpio y diseños únicos.</p>
+                        <div class="skills">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Git / GitHub</span>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: GIT MANUAL -->
+        <section id="git" class="section">
+            <div class="content-wrapper">
+                <h1 class="glitch" data-text="Git Manual">Git Manual</h1>
+                <p class="subtitle">El sistema de control de versiones distribuido.</p>
+
+                <div class="terminal-container">
+                    <div class="terminal-header">
+                        <span class="btn red"></span>
+                        <span class="btn yellow"></span>
+                        <span class="btn green"></span>
+                        <span class="title">user@devhub:~</span>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="command-list">
+                            <button class="cmd-btn" data-cmd="definicion">definición</button>
+                            <button class="cmd-btn" data-cmd="git init">git init</button>
+                            <button class="cmd-btn" data-cmd="git add .">git add .</button>
+                            <button class="cmd-btn" data-cmd="git commit -m">git commit</button>
+                            <button class="cmd-btn" data-cmd="git status">git status</button>
+                            <button class="cmd-btn" data-cmd="git log">git log</button>
+                        </div>
+                        <div class="terminal-output">
+                            <p id="terminal-text" class="prompt">Selecciona un comando para ver su descripción...</p>
+                            <span class="cursor">_</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: GITHUB MANUAL -->
+        <section id="github" class="section">
+            <div class="content-wrapper">
+                <h1 class="neon-text">GitHub Manual</h1>
+                <p class="subtitle">Colaboración y alojamiento de código global.</p>
+
+                <div class="cards-container">
+                    <div class="card" data-modal="definicion">
+                        <div class="card-icon">🌍</div>
+                        <h3>Definición</h3>
+                        <p>Plataforma para alojamiento de código y colaboración global basada en el sistema Git.</p>
+                    </div>
+                    <div class="card" data-modal="repositorios">
+                        <div class="card-icon">🐙</div>
+                        <h3>Repositorios</h3>
+                        <p>El lugar donde tu proyecto vive. Puede ser local o remoto en los servidores de GitHub para
+                            que otros colaboren.</p>
+                    </div>
+                    <div class="card" data-modal="forks">
+                        <div class="card-icon">🔀</div>
+                        <h3>Forks</h3>
+                        <p>Una copia personal del proyecto de otra persona para experimentar, arreglar bugs o añadir
+                            cosas sin afectar el original.</p>
+                    </div>
+                    <div class="card" data-modal="pull_requests">
+                        <div class="card-icon">⬆️</div>
+                        <h3>Pull Requests</h3>
+                        <p>Proponer cambios a un repositorio original avisando a los dueños para que revisen, discutan e
+                            integren tu código.</p>
+                    </div>
+                    <div class="card" data-modal="actions">
+                        <div class="card-icon">⚙️</div>
+                        <h3>Actions</h3>
+                        <p>Automatiza tus flujos de trabajo: CI/CD, pruebas de código y despliegue directamente desde
+                            GitHub.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODAL GITHUB -->
+        <div id="github-modal" class="modal-overlay">
+            <div class="modal-content">
+                <span class="modal-close">&times;</span>
+                <h2 id="modal-title">Título</h2>
+                <div class="modal-body">
+                    <img id="modal-image" src="" alt="Ilustración GitHub">
+                    <p id="modal-text">Texto detallado aquí.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
